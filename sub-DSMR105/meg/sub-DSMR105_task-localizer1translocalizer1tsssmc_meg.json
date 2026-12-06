@@ -1,0 +1,31 @@
+{
+  "TaskName": "localizer1translocalizer1tsssmc",
+  "Manufacturer": "Elekta",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": {
+    "SSS": {
+      "in_order": 8,
+      "out_order": 3
+    },
+    "tSSS": {
+      "buflen_s": 10.0,
+      "subspace_correlation": 0.9800000190734863
+    }
+  },
+  "RecordingDuration": 1115.999,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": true,
+  "DigitizedHeadPoints": true,
+  "MEGChannelCount": 306,
+  "MEGREFChannelCount": 0,
+  "ContinuousHeadLocalization": false,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1
+}
