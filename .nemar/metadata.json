@@ -1,9 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Reactivation strength during cued recall is modulated by graph distance within cognitive maps",
+  "description": "A BIDS-formatted derivative MEG dataset of 30 participants recorded during functional localizer and cued-recall testing sessions, supporting a study of how reactivation strength during cued recall relates to graph distance within learned cognitive maps. The recordings are Maxwell-filtered with head-position realignment applied upstream, and were converted from the original Zenodo deposit with trigger-based events.",
+  "methods_description": "MEG was recorded on an Elekta system at 1000 Hz in two functional localizer parts and one testing session per participant. The upstream depositors applied Maxwell filtering (SSS/tSSS) with movement correction to the head position of the first localizer. The files were converted to BIDS with MNE-BIDS, and events were read from stimulus channel STI101.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Kern, Simon": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "cognitive map"
+    },
+    {
+      "term": "memory reactivation"
+    },
+    {
+      "term": "cued recall"
+    },
+    {
+      "term": "graph distance"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8001755",
@@ -26,14 +53,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Reactivation strength during cued recall is modulated by graph distance within cognitive maps",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "86.12 GB (73 files)"
   ],
@@ -43,29 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS derivative MEG dataset of 30 participants (72 recordings, about 19.3 h) from a study of memory reactivation during cued recall within learned cognitive maps. It includes two functional localizer parts and a testing session per participant. The recordings were Maxwell-filtered with head-position realignment by the original depositors, and the dataset is a signal-identical BIDS conversion of the Zenodo release.",
-  "methods_description": "MEG was recorded on an Elekta system at 1000 Hz, with a functional localizer in two parts and a testing session for each participant. Upstream depositors applied MaxFilter (SSS/tSSS) with movement correction, realigning head position to the first localizer. Events were read from stimulus channel STI101. The conversion to BIDS used MNE-Python and mne-bids, with no further filtering or resampling.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "memory reactivation"
-    },
-    {
-      "term": "cued recall"
-    },
-    {
-      "term": "cognitive maps"
-    },
-    {
-      "term": "graph distance"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    }
-  ],
-  "source_hash": "750c3f7497fed91907f4add7c7c44e3507980c3c6e7d37df4ca92897e0d978d5"
+  "source_hash": "3d79899ad71fe542320312c93b733ac2fdac6a1fd4ab5f0f01c9695ef189f843"
 }
