@@ -9,12 +9,13 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.8001755",
-      "URL": "https://zenodo.org/records/8001755"
+      "URL": "https://zenodo.org/records/8001755",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.7554/elife.93357",
-    "https://zenodo.org/records/8001755"
+    "https://doi.org/10.5281/zenodo.8001755"
   ],
   "GeneratedBy": [
     {
@@ -25,6 +26,6 @@
   "EthicsApprovals": [
     "The study was approved by the ethics committee of the Medical Faculty Mannheim of Heidelberg University (ID: 2020-609)."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the Zenodo v1 data release (https://doi.org/10.5281/zenodo.8001755, Version 1, CC-BY-4.0) and Kern & Doeller (eLife, https://doi.org/10.7554/elife.93357)."
 }
