@@ -1,9 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Reactivation strength during cued recall is modulated by graph distance within cognitive maps",
+  "description": "A derivative MEG subset of a study on how reactivation strength during cued recall is modulated by graph distance within learned cognitive maps. It contains 72 of 90 upstream FIF recordings: two functional-localizer parts for 30 participants and cued-recall sessions for 12. Recordings were acquired on a MEGIN/Elekta TRIUX system and Maxwell-filtered upstream, with BIDS-formatted metadata and events.",
+  "methods_description": "MEG was recorded with a MEGIN/Elekta TRIUX system (306 sensors: 102 magnetometers and 204 planar gradiometers) at 1000 Hz with a 0.1-330 Hz acquisition band-pass. Upstream MaxFilter processing with movement correction to the initial localizer head position was applied. No additional filtering, resampling or re-referencing was applied in this conversion.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Kern, Simon": {}
   },
+  "keywords": [
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "cognitive map"
+    },
+    {
+      "term": "cued recall"
+    },
+    {
+      "term": "memory reactivation"
+    },
+    {
+      "term": "functional localizer"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8001755",
@@ -26,14 +53,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Reactivation strength during cued recall is modulated by graph distance within cognitive maps",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "formats": [
     ".fif",
     ".html",
@@ -42,29 +66,8 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A derivative MEG subset of a study on how reactivation strength during cued recall depends on graph distance within learned cognitive maps. It contains 72 of 90 upstream FIF recordings from a MEGIN/Elekta TRIUX system, covering two functional-localizer parts for 30 participants and cued-recall (testing) sessions for 12 participants. Recordings were Maxwell-filtered and movement-corrected upstream, and are shared in BIDS format with events and channel metadata.",
-  "methods_description": "MEG was acquired on a MEGIN/Elekta TRIUX (306 sensors: 102 magnetometers and 204 planar gradiometers) at 1000 Hz with a 0.1-330 Hz acquisition band-pass. Upstream processing applied Maxwell filtering (SSS/tSSS) and movement correction to the initial localizer head position. Events retain raw STI101 trigger codes.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "cognitive map"
-    },
-    {
-      "term": "cued recall"
-    },
-    {
-      "term": "memory reactivation"
-    },
-    {
-      "term": "functional localizer"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    }
+  "sizes": [
+    "86.12 GB (73 files)"
   ],
-  "source_hash": "2b12604ac66fdbe705989424b018941b31d5aa3eb8330e9599c918db8eca1d02"
+  "source_hash": "fcbc8d5c4017af4faf4054257d15716b59ae8e76bf5b222b37aea88792dd4931"
 }
