@@ -206,7 +206,7 @@
       "study": "CodexSprintBidsMeg",
       "task": "Other",
       "device": "MEG",
-      "report": "codexsprintbidsmeg/codexsprintbidsmeg_light_20261214T084038Z_validation.html",
+      "report": "report.html",
       "snapshot_key": "codexsprintbidsmeg_light",
       "figures": {},
       "primary": null,
@@ -275,7 +275,7 @@
       },
       "steps": {}
     },
-    "single_file_report": "codexsprintbidsmeg/codexsprintbidsmeg_light_20261214T084038Z_validation.single.html"
+    "single_file_report": "report.html"
   },
   "failures": []
 }

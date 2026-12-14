@@ -1,4 +1,5 @@
 1.0.3 2026-12-14
+  - Distinguished full recording-probe coverage from the three-participant light-tier report and reconciled the report links.
   - Corrected the 72-of-90 recording scope: 18 study testing files were omitted by the original filename filter, not established to be pilot recordings; README names every omitted source file.
   - Corrected the event-row inventory and supplied source-backed descriptions from the pinned trigger table without changing event rows.
   - Reconciled channel counts and physical units with FIF headers and corrected the paper citation and source version.

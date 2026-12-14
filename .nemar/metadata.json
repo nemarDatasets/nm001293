@@ -34,9 +34,6 @@
     "meg"
   ],
   "resource_type_specific": "MEG Dataset",
-  "sizes": [
-    "86.12 GB (73 files)"
-  ],
   "formats": [
     ".fif",
     ".html",

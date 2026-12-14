@@ -6,7 +6,8 @@ Automated signal quality and feasibility summary for `Reactivation strength duri
 - **Modality**: MEG
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study
-- **Subjects Analyzed**: 30
+- **Full recording probe**: 30 participants, all 72 recordings
+- **Detailed NeuralReport analysis**: light-tier subset of three participants
 - **Recordings Loaded**: 72 / 72
 - **Total Recording Duration**: 19.3044 hours
 - **Sampling Frequencies (Hz)**: 1000.0
