@@ -14,6 +14,21 @@
     "Description": "Integer trigger code read from the stimulus channel (same as trial_type)."
   },
   "trial_type": {
-    "Description": "Raw trigger code read from the stimulus channel of the recording; what each code means is not documented upstream in the files (stimulus channel STI101)."
+    "Description": "Raw trigger code from STI101. Descriptions follow trigger_description.txt in Zenodo v1, https://doi.org/10.5281/zenodo.8001755. Image/item numbers are source stimulus codes, not semantic labels.",
+    "Levels": {
+      "1": "Item 1 is shown",
+      "2": "Item 2 is shown",
+      "3": "Item 3 is shown",
+      "4": "Item 4 is shown",
+      "5": "Item 5 is shown",
+      "6": "Item 6 is shown",
+      "7": "Item 7 is shown",
+      "8": "Item 8 is shown",
+      "9": "Item 9 is shown",
+      "10": "Item 10 is shown",
+      "32": "Feedback prompt",
+      "99": "Fixation cross before first image",
+      "255": "Start and end trigger"
+    }
   }
 }

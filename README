@@ -1,42 +1,74 @@
+Derivative MEG subset of the cognitive-map cued-recall study: 72 of 90 upstream FIF recordings, comprising both functional-localizer parts for 30 participants and cued recall for 12. The other 18 cued-recall recordings are omitted, as detailed below. This is not the complete upstream dataset.
+
 # Reactivation strength during cued recall is modulated by graph distance within cognitive maps
 
-## What this dataset is
+## Pinned source and rights
 
-BIDS (derivative) MEG dataset: Reactivation strength during cued recall is modulated by graph distance within cognitive maps. This deposit contains 30 participant(s); 72 MEG recording(s); task(s): localizer1translocalizer1tsssmc, localizer2translocalizer1tsssmc, testingtranslocalizer1tsssmc. Source record: https://zenodo.org/records/8001755.
-Description of the upstream record (as written by its authors; it describes the whole upstream record, not only the files in this release): Data for the paper "“Reactivation strength during cued recall is modulated by graph distance within cognitive maps". Three files are uploaded per participant, the functional localizer in two parts and the testing session in a single part. All files are MaxFiltered and the head positioning has been realigned using MaxFilter movement correction to the head position during the initial localizer 1. All relevant information can be found in the related publication.
+Simon Kern, *Reactivation strength during cued recall is modulated by graph distance within cognitive maps*, Zenodo **v1**, https://doi.org/10.5281/zenodo.8001755 (https://zenodo.org/records/8001755). The registered title is retained verbatim. The source record lists Kern, Simon as its sole creator and licenses this version under CC BY 4.0. The same license applies here; see LICENSE.
 
-This BIDS dataset contains 72 MEG recordings from 30 subject labels, 19.3 h of data in total (measured from the file headers).
+The associated paper is https://doi.org/10.7554/eLife.93357. Its data-availability statement cites this exact Zenodo record. Later Zenodo versions and resting-state data are not included.
 
+## Scope and file reconciliation
 
-## Citation and contact
+The pinned source contains **91 files: 90 FIF recordings and trigger_description.txt**. This deposit contains **72 FIF recordings**, each with a MEG JSON sidecar, channels.tsv, events.tsv and events.json: 30 first-localizer recordings, 30 second-localizer recordings and 12 cued-recall recordings. There are 30 participant rows and 30 subject directories. The paper reports 30 retained participants after replacing one excluded participant; the pinned source also contains 30 distinct recording prefixes.
 
-Kern, Simon. "Reactivation strength during cued recall is modulated by graph distance within cognitive maps". https://zenodo.org/records/8001755.
+The original conversion excluded the 18 files listed below because its filename filter classified the literal `_test_` token as test/pilot data (the conversion log reports `test_or_pilot: 18`). This was a filename-filter error: the source identifies these as study testing recordings, not pilots. They remain outside this explicitly documented subset; no scientific exclusion is claimed. Files using `_testing_` were retained. No recording content is added or removed by this metadata revision.
 
-## Source
-Upstream record: Reactivation strength during cued recall is modulated by graph distance within cognitive maps, https://doi.org/10.5281/zenodo.8001755 (CC-BY-4.0), retrieved 2026-12-06.
-Associated publication: https://doi.org/10.7554/elife.93357
-Participant count: the upstream record's description states no participant count (its paper or other files may); the 30 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Omitted source recordings, all for the filename-filter reason above:
 
-## What was converted
-- Every recording file of the type above found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- The 72 upstream recording files (FIF) were read with MNE-Python and written with mne-bids as MEG BIDS (`.fif`). Sampling rate(s) in this release: 1000 Hz; channel names and units come from the source files. No filtering, resampling or re-referencing was applied here.
-- Recording dates, subject information, experimenter, free-text description and project fields were removed from the headers and re-read from the written files to confirm.
-- 52099 events were read from the recordings themselves (72 recording(s): stimulus channel STI101) and written to `events.tsv`. Where they come from a stimulus channel, `trial_type` is the raw trigger code stored in the file; what each code means is described in the upstream record or its publication, not in the files, and is not documented here.
-- Processing state: 72 of the 72 recordings were Maxwell-filtered (SSS/tSSS, with or without head-position transformation) by the upstream depositors before deposit (read from the processing history stored in the FIF files, and written to the `SoftwareFilters` field of the MEG sidecars); the unfiltered recordings are not part of this release. This dataset is therefore labelled as a derivative (`DatasetType: derivative`).
-- Channel types in this release: bio x216, chpi x648, grad x14688, ias x792, mag x7344, stim x72, syst x72.
+- `DSMR103_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR101_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR111_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR113_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR114_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR117_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR119_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR121_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR122_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR123_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR124_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR125_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR126_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR127_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR128_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR129_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR130_test_trans[localizer1]_tsss_mc.fif`
+- `DSMR131_test_trans[localizer1]_tsss_mc.fif`
 
-## What was left out
-Not included: the other files of the upstream record (1 x .txt) and the recording files that are not of the type above. Anatomical images and head surfaces, if any, are never part of this release. Also left out: 18 test/pilot file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+The remaining omitted source file, `trigger_description.txt`, is documentation rather than a recording. Its trigger meanings are incorporated into events.json and cited there; the source text file itself is not copied. No anatomical images, participant speech recordings, or behavioural exports are supplied by this pinned source inventory or included here.
 
-## Conversion
+## Task labels
 
-Converted to BIDS MEG (`DatasetType`: `derivative`) using Maxwell filtering (SSS/tSSS), applied upstream retaining the upstream Maxwell-filtered MEG signals. Sidecar sampling frequency: 1000.0 Hz.
+The existing task labels retain normalized upstream filename tokens:
 
-## Licence and ethics status (2026-12-06)
+| BIDS task label | Source condition | Number of recordings |
+|---|---|---:|
+| localizer1translocalizer1tsssmc | First functional-localizer part, transformed to the initial localizer head position and Maxwell-filtered upstream | 30 |
+| localizer2translocalizer1tsssmc | Second functional-localizer part, with the same upstream processing | 30 |
+| testingtranslocalizer1tsssmc | Cued-recall testing, with the same upstream processing | 12 |
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The study was approved by the ethics committee of the Medical Faculty Mannheim of Heidelberg University (ID: 2020-609).
+Subject labels preserve the source recording prefixes, with one label per retained person. No demographic values or cross-study participant matching were added.
 
-## At a glance
+## Acquisition, processing and physical units
 
-- 30 participant(s); 72 MEG recording(s); task(s): localizer1translocalizer1tsssmc, localizer2translocalizer1tsssmc, testingtranslocalizer1tsssmc; device (sidecar): Elekta; sampling 1000.0 Hz.
+The paper reports a MEGIN/Elekta TRIUX with 306 MEG sensors (102 magnetometers and 204 planar gradiometers), acquired at **1000 Hz** with a **0.1–330 Hz acquisition band-pass**. The deposited FIF recordings also use **1000 Hz**. The source describes MaxFilter processing and movement correction to the initial localizer head position; this is why DatasetType is derivative. Later analysis preprocessing described in the paper is not asserted to have been applied to this deposit.
+
+Each deposited recording has 331 channels: 306 MEG sensor channels, 12 other MEG/system channels, nine head-localization channels, three miscellaneous biological channels and one stimulus channel. Channel units are read from FIF header unit codes: magnetometers T, planar gradiometers T/m, and voltage-valued biological/active-shielding channels V. Channels whose FIF header has no physical unit remain n/a. STI101 is represented as dimensionless trigger codes (n/a), even though its acquisition header uses a voltage unit. Channel-count fields reconcile with channels.tsv, including three miscellaneous channels per recording.
+
+The existing conversion removed recording dates, subject information, experimenter, free-text description and project fields from FIF headers. It applied no additional signal filtering, resampling or re-referencing. This revision changes metadata and event descriptions only.
+
+## Events
+
+The 72 events.tsv files contain **51,439 rows** in total. These retain the raw STI101 trigger codes and their stored sample/onset timing. The localizer and testing trigger tables in the pinned source define different code sets, and each events.json uses the appropriate table. Image/item numbers remain source stimulus codes; no semantic image labels are invented. Other localizer codes retain the source's generic debugging description. No event rows are added, removed or retimed by this revision.
+
+## Ethics
+
+The paper's Participants section states:
+
+> The study was approved by the ethics committee of the Medical Faculty Mannheim of Heidelberg University (ID: 2020-609).
+
+This exact sentence is stored in EthicsApprovals. The paper additionally describes written consent to share anonymized raw and processed data in an open-access repository.
+
+## Recording duration and quality report
+
+FIF headers sum to **19.304444 hours** across the 72 deposited recordings (sample counts divided by sampling frequency). The recording probe read all 72 files and found no corrupt, all-NaN or entirely flat recordings. The [NeuralReport](derivatives/neuralreport/report.html) provides light-tier QC for a subset of three participants; it is not a full-cohort scientific analysis. The QC loader uses the FIF first-sample offset to align its timeline and event onsets; the deposited signals and events.tsv files are unchanged.

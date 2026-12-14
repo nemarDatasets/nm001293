@@ -1,3 +1,9 @@
+1.0.3 2026-12-14
+  - Corrected the 72-of-90 recording scope: 18 study testing files were omitted by the original filename filter, not established to be pilot recordings; README names every omitted source file.
+  - Corrected the event-row inventory and supplied source-backed descriptions from the pinned trigger table without changing event rows.
+  - Reconciled channel counts and physical units with FIF headers and corrected the paper citation and source version.
+  - Added the NeuralReport files claimed by the earlier 1.0.2 entry but absent from that committed tree; fresh validation, committed screening and header measurements accompany this revision.
+
 1.0.2 2026-12-11
   - Pinned SourceDatasets Version to "1" for Zenodo record 10.5281/zenodo.8001755 (CC-BY-4.0), updated TRIG channel units from V to n/a across 72 *_channels.tsv files, verified 72/72 Elekta .fif headers are anonymized (meas_date/subject_info/experimenter/proj_name/description clean via mne.io.read_raw_fif), generated regular-Git 4-file derivatives/neuralreport/ with .gitattributes, added root CC-BY-4.0 LICENSE, and scrubbed README boilerplate.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).

@@ -14,6 +14,34 @@
     "Description": "Integer trigger code read from the stimulus channel (same as trial_type)."
   },
   "trial_type": {
-    "Description": "Raw trigger code read from the stimulus channel of the recording; what each code means is not documented upstream in the files (stimulus channel STI101)."
+    "Description": "Raw trigger code from STI101. Descriptions follow trigger_description.txt in Zenodo v1, https://doi.org/10.5281/zenodo.8001755. Image/item numbers are source stimulus codes, not semantic labels.",
+    "Levels": {
+      "1": "Image 1 is displayed",
+      "2": "Image 2 is displayed",
+      "3": "Image 3 is displayed",
+      "4": "Image 4 is displayed",
+      "5": "Image 5 is displayed",
+      "6": "Image 6 is displayed",
+      "7": "Image 7 is displayed",
+      "8": "Image 8 is displayed",
+      "9": "Image 9 is displayed",
+      "10": "Image 10 is displayed",
+      "96": "Other trigger; the upstream localizer table labels other codes as debugging",
+      "98": "Fixation before audio onset",
+      "99": "Fixation cross and audio onset",
+      "101": "Image 1 is displayed with distractor",
+      "102": "Image 2 is displayed with distractor",
+      "103": "Image 3 is displayed with distractor",
+      "104": "Image 4 is displayed with distractor",
+      "105": "Image 5 is displayed with distractor",
+      "106": "Image 6 is displayed with distractor",
+      "107": "Image 7 is displayed with distractor",
+      "108": "Image 8 is displayed with distractor",
+      "109": "Image 9 is displayed with distractor",
+      "110": "Image 10 is displayed with distractor",
+      "124": "Other trigger; the upstream localizer table labels other codes as debugging",
+      "127": "Button press",
+      "255": "Start and end trigger"
+    }
   }
 }

@@ -13,7 +13,7 @@
       "subspace_correlation": 0.9800000190734863
     }
   },
-  "RecordingDuration": 1095.999,
+  "RecordingDuration": 1096.0,
   "RecordingType": "continuous",
   "DewarPosition": "n/a",
   "DigitizedLandmarks": true,
@@ -26,6 +26,6 @@
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
-  "MiscChannelCount": 0,
+  "MiscChannelCount": 3,
   "TriggerChannelCount": 1
 }
